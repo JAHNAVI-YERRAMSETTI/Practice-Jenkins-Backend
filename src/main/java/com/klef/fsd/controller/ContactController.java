@@ -14,6 +14,12 @@ public class ContactController {
     @Autowired
     private ContactService contactService;
 
+    @GetMapping("/demo")
+	public String demo()
+	{
+		return "Jenkins Demo";
+}
+    
     @PostMapping("/add")
     public ResponseEntity<String> addContact(@RequestBody Contact contact) {
         String result = contactService.addContact(contact);
