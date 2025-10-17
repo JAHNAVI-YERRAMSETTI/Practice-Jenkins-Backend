@@ -63,7 +63,7 @@
 	</dependencies>
 
 	<build>
-	<finalName>mypracticespringbootproject</finalName>
+	<finalName>mypracticebackend</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
